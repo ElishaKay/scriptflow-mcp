@@ -13,6 +13,10 @@ ScriptFlow is a script workflow management system built on the Model Context Pro
 4. **Powerful Management**: Search, organize, edit, and version your automation library
 5. **Team Collaboration**: Share proven workflows across your organization
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/yanmxa-scriptflow-mcp).
+
 ## Features
 
 - **Add/Edit/Remove** scripts with metadata
